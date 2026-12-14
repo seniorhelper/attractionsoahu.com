@@ -4,7 +4,13 @@
 
 ## Pages
 - [Home](https://attractionsoahu.com/): attractions, beaches, snorkel and dive spots, bucket-list builder, tips and FAQ
-- [Things to do on Oahu](https://attractionsoahu.com/things-to-do/)
+- [Things to do on Oahu](https://attractionsoahu.com/things-to-do/): 80+ hikes, beaches, food spots and free activities
+- [Hanauma Bay](https://attractionsoahu.com/hanauma-bay/): reservations, fees and snorkeling rules
+- [Diamond Head](https://attractionsoahu.com/diamond-head/): reservations, fees, hours and trail guide
+- [Pearl Harbor](https://attractionsoahu.com/pearl-harbor/): USS Arizona Memorial visit planning
+- [North Shore day trip](https://attractionsoahu.com/north-shore-oahu-day-trip/): Haleiwa, Waimea Bay, Laniakea turtle etiquette (10 ft), Pipeline and Sunset viewing, shrimp trucks, winter vs summer
+- [About](https://attractionsoahu.com/about/)
+- [Contact](https://attractionsoahu.com/contact/)
 - [Privacy](https://attractionsoahu.com/privacy/)
 
 ## Editorial notes
